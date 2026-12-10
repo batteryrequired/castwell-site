@@ -1,15 +1,15 @@
 {
- "version": "0.38.3",
+ "version": "0.38.4",
  "url": "https://batteryrequired.github.io/castwell-site/downloads/CastwellSetup.exe",
- "sha256": "8c0062e0567018373e9c1b0a431507e47719d64409e5c4b7c31e0710900e17e9",
- "size": 11477922,
+ "sha256": "29e7b5e01746305006a37f4527d03751e5306055f76ba46563c419b14551ac62",
+ "size": 11478169,
  "page": "https://batteryrequired.github.io/castwell-site/",
- "notes": "Gift bombs say how many (25 GIFTED SUBS and who got them), and a Twitch Reconnect button when the sign-in runs out.",
+ "notes": "The dashboard no longer flickers between \"isn't running\" and running when one status check comes back late.",
  "linux": {
-  "version": "0.38.3",
+  "version": "0.38.4",
   "beta": true,
   "url": "https://batteryrequired.github.io/castwell-site/downloads/Castwell-Toolkit-x86_64.AppImage",
-  "sha256": "11db2bc838f0fc76703016fc4b3a4442bb02c0a72d084bf1d71743211db35530",
+  "sha256": "7aae8262a25b0ee8ee671df4d947707b5fbe359b8348bce16cc9bb0c915cf118",
   "size": 53541368
  }
 }
