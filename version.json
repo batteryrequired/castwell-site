@@ -1,15 +1,15 @@
 {
- "version": "0.38.1",
+ "version": "0.38.2",
  "url": "https://batteryrequired.github.io/castwell-site/downloads/CastwellSetup.exe",
- "sha256": "dc32670dec84d14690c12a138d3ff8e98c902f1d47bcfdd81e61dda124446651",
- "size": 11478429,
+ "sha256": "946f9267738d1753d2a893c10404e77f27a16e9d1fbf3339bca114581ac11b7d",
+ "size": 11477247,
  "page": "https://batteryrequired.github.io/castwell-site/",
- "notes": "Facebook works everywhere the other platforms do: Stars count like Bits (goals, credits, points, stats...), commands for each reaction, and Facebook through Streamlabs. The browser extension 1.3 is in the Chrome and Firefox stores, and the Streamlabs alert import works again.",
+ "notes": "Check for updates now covers every OBS plugin, and plugin zips with the newer layout install.",
  "linux": {
-  "version": "0.38.1",
+  "version": "0.38.2",
   "beta": true,
   "url": "https://batteryrequired.github.io/castwell-site/downloads/Castwell-Toolkit-x86_64.AppImage",
-  "sha256": "7206fe8094b9b29a4bc3f6b23f8432a4b1310d7ef058cfdff371138476330b47",
-  "size": 53537272
+  "sha256": "54a4f317e30e3081a786244e132961e658a75ed39d3a689622df4ca6e66830f3",
+  "size": 53541368
  }
 }
