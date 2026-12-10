@@ -1,15 +1,15 @@
 {
- "version": "0.38.2",
+ "version": "0.38.3",
  "url": "https://batteryrequired.github.io/castwell-site/downloads/CastwellSetup.exe",
- "sha256": "946f9267738d1753d2a893c10404e77f27a16e9d1fbf3339bca114581ac11b7d",
- "size": 11477247,
+ "sha256": "8c0062e0567018373e9c1b0a431507e47719d64409e5c4b7c31e0710900e17e9",
+ "size": 11477922,
  "page": "https://batteryrequired.github.io/castwell-site/",
- "notes": "Check for updates now covers every OBS plugin, and plugin zips with the newer layout install.",
+ "notes": "Gift bombs say how many (25 GIFTED SUBS and who got them), and a Twitch Reconnect button when the sign-in runs out.",
  "linux": {
-  "version": "0.38.2",
+  "version": "0.38.3",
   "beta": true,
   "url": "https://batteryrequired.github.io/castwell-site/downloads/Castwell-Toolkit-x86_64.AppImage",
-  "sha256": "54a4f317e30e3081a786244e132961e658a75ed39d3a689622df4ca6e66830f3",
+  "sha256": "11db2bc838f0fc76703016fc4b3a4442bb02c0a72d084bf1d71743211db35530",
   "size": 53541368
  }
 }
