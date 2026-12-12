@@ -1,15 +1,15 @@
 {
- "version": "0.38.4",
+ "version": "0.38.5",
  "url": "https://batteryrequired.github.io/castwell-site/downloads/CastwellSetup.exe",
- "sha256": "29e7b5e01746305006a37f4527d03751e5306055f76ba46563c419b14551ac62",
- "size": 11478169,
+ "sha256": "5cf5d48de53dbbe5d2a758aae5ce9f29a0638fbe8590a92ea31b4249b2c18c4f",
+ "size": 11480356,
  "page": "https://batteryrequired.github.io/castwell-site/",
- "notes": "The dashboard no longer flickers between \"isn't running\" and running when one status check comes back late.",
+ "notes": "OBS plugin updates: Aitum Vertical 1.6.9 and Advanced Scene Switcher install, a plugin you updated by hand is no longer offered again, and plugins you added yourself are checked too.",
  "linux": {
-  "version": "0.38.4",
+  "version": "0.38.5",
   "beta": true,
   "url": "https://batteryrequired.github.io/castwell-site/downloads/Castwell-Toolkit-x86_64.AppImage",
-  "sha256": "7aae8262a25b0ee8ee671df4d947707b5fbe359b8348bce16cc9bb0c915cf118",
-  "size": 53541368
+  "sha256": "9d94605361312c9db9e14d9e04bbc2d7bffc7a4a330ab4bbe3d1792253263f4d",
+  "size": 53545464
  }
 }
