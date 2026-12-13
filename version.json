@@ -1,15 +1,15 @@
 {
- "version": "0.38.5",
+ "version": "0.38.6",
  "url": "https://batteryrequired.github.io/castwell-site/downloads/CastwellSetup.exe",
- "sha256": "5cf5d48de53dbbe5d2a758aae5ce9f29a0638fbe8590a92ea31b4249b2c18c4f",
- "size": 11480356,
+ "sha256": "437f5843c2b3a80af886adbd2368f3263b7c1e215b138f6c3cb04f0ecc93e3c4",
+ "size": 11480986,
  "page": "https://batteryrequired.github.io/castwell-site/",
- "notes": "OBS plugin updates: Aitum Vertical 1.6.9 and Advanced Scene Switcher install, a plugin you updated by hand is no longer offered again, and plugins you added yourself are checked too.",
+ "notes": "The advanced shoutout player no longer needs FrankerFaceZ: Castwell presses Twitch's Start Watching itself, setup is one step, and the play-button flash is gone.",
  "linux": {
-  "version": "0.38.5",
+  "version": "0.38.6",
   "beta": true,
   "url": "https://batteryrequired.github.io/castwell-site/downloads/Castwell-Toolkit-x86_64.AppImage",
-  "sha256": "9d94605361312c9db9e14d9e04bbc2d7bffc7a4a330ab4bbe3d1792253263f4d",
+  "sha256": "9de1a2a121ff4e9c3eec86cdf654415b40180b6a5da70a7735a74668579afb15",
   "size": 53545464
  }
 }
